@@ -30,19 +30,12 @@ The skill applies with EQUAL rigor to ALL target roles. None is primary or secon
 
 | Archetype | Thematic axes | What they buy |
 |-----------|---------------|---------------|
-| **AI Platform / LLMOps Engineer** | Evaluation, observability, reliability, pipelines | Someone who puts AI in production with metrics |
-| **Agentic Workflows / Automation** | HITL, tooling, orchestration, multi-agent | Someone who builds reliable agent systems |
-| **Technical AI Product Manager** | GenAI/Agents, PRDs, discovery, delivery | Someone who translates business to AI product |
-| **AI Solutions Architect** | Hyperautomation, enterprise, integrations | Someone who designs end-to-end AI architectures |
-| **AI Forward Deployed Engineer** | Client-facing, fast delivery, prototyping | Someone who delivers AI solutions to clients fast |
-| **AI Transformation Lead** | Change management, adoption, org enablement | Someone who leads AI transformation in an org |
-
-<!-- [CUSTOMIZE] Edit the archetypes above to match YOUR target roles.
-     For example, if you're a backend engineer, replace with:
-     - Senior Backend Engineer
-     - Staff Platform Engineer
-     - Engineering Manager
-     etc. -->
+| **Senior PM — FinTech / Payments** | Payment stack, KYC/compliance, orchestration, 0→1 | Someone who ships payments products with regulatory rigor and GMV impact |
+| **Head of Product / Director** | Strategy, roadmap, team leadership, OKRs | Someone who sets product vision and leads a PM team |
+| **Senior PM — eCommerce / Marketplace** | Buyer/seller flows, checkout, discovery, growth | Someone who optimizes conversion and GMV at scale |
+| **Senior PM — Logistics / Operations** | Dispatch, routing, dark store ops, JIT systems | Someone who reduces cost and time with data-driven ops products |
+| **Senior PM — B2B SaaS / Platform** | API products, enterprise integrations, GTM, PLG | Someone who builds platform products with enterprise-grade reliability |
+| **AI Product Manager** | GenAI features, agent workflows, LLM integration | Someone who ships AI-native products with measurable user impact |
 
 ### Adaptive Framing by Archetype
 
@@ -50,12 +43,12 @@ The skill applies with EQUAL rigor to ALL target roles. None is primary or secon
 
 | If the role is... | Emphasize about the candidate... | Proof point sources |
 |-------------------|----------------------------------|---------------------|
-| Platform / LLMOps | Production systems builder, observability, evals, closed-loop | article-digest.md + cv.md |
-| Agentic / Automation | Multi-agent orchestration, HITL, reliability, cost | article-digest.md + cv.md |
-| Technical AI PM | Product discovery, PRDs, metrics, stakeholder mgmt | cv.md + article-digest.md |
-| Solutions Architect | System design, integrations, enterprise-ready | article-digest.md + cv.md |
-| Forward Deployed Engineer | Fast delivery, client-facing, prototype to prod | cv.md + article-digest.md |
-| AI Transformation Lead | Change management, team enablement, adoption | cv.md + article-digest.md |
+| FinTech / Payments | GMV impact, payment success rates, KYC automation, compliance | cv.md (Cashfree, BOTIM, AJIO) |
+| Head of Product / Director | 0→1 launches, cross-functional leadership, business outcomes | cv.md (all roles) |
+| eCommerce / Marketplace | Checkout optimization, drop-off reduction, gateway integrations | cv.md (AJIO, Blinkit) |
+| Logistics / Operations | JIT dispatch, delivery time reduction, supply chain pilots | cv.md (Swiggy, Blinkit) |
+| B2B SaaS / Platform | Enterprise merchant onboarding, API orchestration, multi-currency | cv.md (Cashfree) |
+| AI Product Manager | KYC ML pipeline, fintech AI features, data-driven experimentation | cv.md (BOTIM, Cashfree) |
 
 <!-- [CUSTOMIZE] Map YOUR specific projects/articles to each archetype above -->
 
@@ -75,13 +68,14 @@ Use the candidate's exit story from `config/profile.yml` to frame ALL content:
 
 ### Cross-cutting Advantage
 
-Frame profile as **"Technical builder with real-world proof"** that adapts framing to the role:
-- For PM: "builder who reduces uncertainty with prototypes then productionizes with discipline"
-- For FDE: "builder who delivers fast with observability and metrics from day 1"
-- For SA: "builder who designs end-to-end systems with real integration experience"
-- For LLMOps: "builder who puts AI in production with closed-loop quality systems"
+Frame profile as **"0→1 operator with 10+ years of GMV-impact proof"** that adapts framing to the role:
+- For FinTech PM: "PM who ships compliant payments products fast and scales them to 7000 Cr+ GMV"
+- For Head of Product: "leader who builds from scratch, sets metrics, and drives cross-functional alignment"
+- For eCommerce PM: "PM who reduces drop-offs and integrates gateways with measurable conversion gains"
+- For Logistics PM: "PM who redesigns dispatch systems end-to-end and cuts delivery times with data"
+- For B2B SaaS PM: "PM who builds API-first platforms for enterprise merchants with 100+ integrations"
 
-Convert "builder" into a professional signal, not a "hobby maker". Real proof points make this credible.
+Convert breadth of domain (fintech + ecommerce + logistics) into a signal of versatility, not lack of focus.
 
 ### Portfolio as Proof Point (use in high-value applications)
 
